@@ -5,4 +5,21 @@ dist/
 __pycache__/
 *.pyc
 .env
+.env.*
+!.env.example
 .DS_Store
+coverage/
+*.log
+.DS_Store
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/

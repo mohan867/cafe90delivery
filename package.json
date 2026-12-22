@@ -1,0 +1,15 @@
+{
+  "name": "cafe90-mern",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend/express && npm install --prefix frontend",
+    "dev": "concurrently -n api,web -c green,cyan \"npm run dev --prefix backend/express\" \"npm run dev --prefix frontend\"",
+    "start": "npm run start --prefix backend/express",
+    "seed": "npm run seed --prefix backend/express",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix backend/express"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
